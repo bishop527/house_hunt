@@ -1,6 +1,6 @@
 Town,State,Zip,Filter_Reason,Avg_Commute_Min,Distance_Miles,Median_Price,Price_Per_SqFt,Tax_Rate_Per_1000,Matched_Alias
-South Grafton,MA,01560,"Too far from Work Address 1 (>40 mi, actual: 43.0 mi)",52.77,43,625000.0,252,12.1,
-West Bridgewater,MA,02379,"Too far from Work Address 1 (>40 mi, actual: 41.0 mi)",52.94,41,580000.0,311,13.61,
+South Grafton,MA,01560,"Too far from Work Address 1 (>40 mi, actual: 43.0 mi)",53.36,43,625000.0,252,12.1,
+West Bridgewater,MA,02379,"Too far from Work Address 1 (>40 mi, actual: 41.0 mi)",53.7,41,580000.0,311,13.61,
 Acton,MA,01718,Too far from Work Address 2 (>40 mi),28.48,13,500000.0,235,16.23,
 Arlington,MA,02474,Too far from Work Address 2 (>40 mi),20.89,7,1125000.0,650,10.67,
 Atkinson,NH,03811,Too far from Work Address 2 (>40 mi),51.87,37,482500.0,203,12.82,
@@ -68,36 +68,36 @@ Wilmington,MA,01887,Too far from Work Address 2 (>40 mi),26.3,15,735000.0,288,11
 Winchester,MA,01890,Too far from Work Address 2 (>40 mi),20.63,7,770000.0,506,11.08,
 Windham,NH,03087,Too far from Work Address 2 (>40 mi),48.03,35,475000.0,310,14.14,
 Woburn,MA,01801,Too far from Work Address 2 (>40 mi),19.77,9,870000.0,471,9.15,
-Allston,MA,02134,"Price > $900,000 (actual: $1,230,000)",28.71,19,1230000.0,535,12.4,Boston
-Auburndale,MA,02466,"Price > $900,000 (actual: $1,437,500)",18.43,10,1437500.0,535,9.69,
-Bedford,MA,01730,"Price > $900,000 (actual: $1,195,000)",9.6,3,1195000.0,541,12.49,
-Belmont,MA,02478,"Price > $900,000 (actual: $1,385,000)",17.85,7,1385000.0,624,11.51,
-Boston,MA,02108,"Price > $900,000 (actual: $966,500)",35.55,21,966500.0,942,12.4,
-Brighton,MA,02135,"Price > $900,000 (actual: $1,315,000)",27.82,16,1315000.0,602,12.4,Boston
-Brookline,MA,02445,"Price > $900,000 (actual: $1,712,700)",32.22,17,1712700.0,726,10.24,
-Cambridge,MA,02138,"Price > $900,000 (actual: $1,488,500)",24.02,11,1488500.0,916,6.67,
-Charlestown,MA,02129,"Price > $900,000 (actual: $1,687,500)",31.25,19,1687500.0,1021,12.4,Boston
-Chestnut Hill,MA,02467,"Price > $900,000 (actual: $1,612,500)",28.34,15,1612500.0,613,9.69,
-Hingham,MA,02043,"Price > $900,000 (actual: $912,500)",55.87,39,912500.0,529,10.47,
-Jamaica Plain,MA,02130,"Price > $900,000 (actual: $907,500)",35.77,19,907500.0,658,12.4,Boston
-Lexington,MA,02420,"Price > $900,000 (actual: $1,950,000)",9.63,3,1950000.0,838,12.31,
-Medfield,MA,02052,"Price > $900,000 (actual: $1,025,000)",38.4,25,1025000.0,465,13.52,
-Medford,MA,02155,"Price > $900,000 (actual: $970,000)",24.36,15,970000.0,512,8.63,
-Natick,MA,01760,"Price > $900,000 (actual: $960,000)",34.15,21,960000.0,450,12.17,
-Needham,MA,02492,"Price > $900,000 (actual: $1,575,000)",27.87,16,1575000.0,611,10.83,
-Needham Heights,MA,02494,"Price > $900,000 (actual: $1,550,000)",21.13,14,1550000.0,430,12.1,Needham
-Newton,MA,02458,"Price > $900,000 (actual: $1,700,000)",24.12,15,1700000.0,520,9.69,
-Newton Center,MA,02459,"Price > $900,000 (actual: $1,407,500)",26.22,15,1407500.0,535,12.1,Newton
-Newton Highlands,MA,02461,"Price > $900,000 (actual: $1,604,500)",23.83,14,1604500.0,533,12.1,Newton
-Newton Upper Falls,MA,02464,"Price > $900,000 (actual: $1,906,000)",20.99,12,1906000.0,507,12.1,Newton
-Newtonville,MA,02460,"Price > $900,000 (actual: $1,720,000)",25.59,13,1720000.0,596,12.1,Newton
-Norfolk,MA,02056,"Price > $900,000 (actual: $919,000)",48.93,30,919000.0,335,14.87,
-Sherborn,MA,01770,"Price > $900,000 (actual: $1,095,000)",37.43,22,1095000.0,317,15.66,
-South Boston,MA,02127,"Price > $900,000 (actual: $1,452,500)",35.7,23,1452500.0,851,12.1,Boston
-Sudbury,MA,01776,"Price > $900,000 (actual: $1,040,000)",27.01,13,1040000.0,355,14.27,
-Waban,MA,02468,"Price > $900,000 (actual: $1,775,000)",20.15,12,1775000.0,574,12.1,
-Watertown,MA,02472,"Price > $900,000 (actual: $955,000)",24.96,9,955000.0,479,12.2,
-West Newton,MA,02465,"Price > $900,000 (actual: $1,200,000)",23.05,11,1200000.0,577,12.1,Newton
+Allston,MA,02134,"Price > $900,000 (actual: $1,230,000)",28.8,19,1230000.0,535,12.4,Boston
+Auburndale,MA,02466,"Price > $900,000 (actual: $1,437,500)",18.61,10,1437500.0,535,9.69,
+Bedford,MA,01730,"Price > $900,000 (actual: $1,195,000)",9.62,3,1195000.0,541,12.49,
+Belmont,MA,02478,"Price > $900,000 (actual: $1,385,000)",17.9,7,1385000.0,624,11.51,
+Boston,MA,02108,"Price > $900,000 (actual: $966,500)",35.49,21,966500.0,942,12.4,
+Brighton,MA,02135,"Price > $900,000 (actual: $1,315,000)",27.93,16,1315000.0,602,12.4,Boston
+Brookline,MA,02445,"Price > $900,000 (actual: $1,712,700)",32.26,17,1712700.0,726,10.24,
+Cambridge,MA,02138,"Price > $900,000 (actual: $1,488,500)",23.21,11,1488500.0,916,6.67,
+Charlestown,MA,02129,"Price > $900,000 (actual: $1,687,500)",31.32,19,1687500.0,1021,12.4,Boston
+Chestnut Hill,MA,02467,"Price > $900,000 (actual: $1,612,500)",28.45,15,1612500.0,613,9.69,
+Hingham,MA,02043,"Price > $900,000 (actual: $912,500)",56.65,39,912500.0,529,10.47,
+Jamaica Plain,MA,02130,"Price > $900,000 (actual: $907,500)",35.92,19,907500.0,658,12.4,Boston
+Lexington,MA,02420,"Price > $900,000 (actual: $1,950,000)",9.66,3,1950000.0,838,12.31,
+Medfield,MA,02052,"Price > $900,000 (actual: $1,025,000)",38.71,25,1025000.0,465,13.52,
+Medford,MA,02155,"Price > $900,000 (actual: $970,000)",24.4,15,970000.0,512,8.63,
+Natick,MA,01760,"Price > $900,000 (actual: $960,000)",34.3,21,960000.0,450,12.17,
+Needham,MA,02492,"Price > $900,000 (actual: $1,575,000)",27.94,16,1575000.0,611,10.83,
+Needham Heights,MA,02494,"Price > $900,000 (actual: $1,550,000)",21.2,14,1550000.0,430,12.1,Needham
+Newton,MA,02458,"Price > $900,000 (actual: $1,700,000)",24.19,15,1700000.0,520,9.69,
+Newton Center,MA,02459,"Price > $900,000 (actual: $1,407,500)",26.37,15,1407500.0,535,12.1,Newton
+Newton Highlands,MA,02461,"Price > $900,000 (actual: $1,604,500)",23.92,14,1604500.0,533,12.1,Newton
+Newton Upper Falls,MA,02464,"Price > $900,000 (actual: $1,906,000)",21.08,12,1906000.0,507,12.1,Newton
+Newtonville,MA,02460,"Price > $900,000 (actual: $1,720,000)",25.73,13,1720000.0,596,12.1,Newton
+Norfolk,MA,02056,"Price > $900,000 (actual: $919,000)",49.26,30,919000.0,335,14.87,
+Sherborn,MA,01770,"Price > $900,000 (actual: $1,095,000)",37.7,22,1095000.0,317,15.66,
+South Boston,MA,02127,"Price > $900,000 (actual: $1,452,500)",36.0,23,1452500.0,851,12.1,Boston
+Sudbury,MA,01776,"Price > $900,000 (actual: $1,040,000)",27.04,13,1040000.0,355,14.27,
+Waban,MA,02468,"Price > $900,000 (actual: $1,775,000)",20.21,12,1775000.0,574,12.1,
+Watertown,MA,02472,"Price > $900,000 (actual: $955,000)",25.01,9,955000.0,479,12.2,
+West Newton,MA,02465,"Price > $900,000 (actual: $1,200,000)",23.16,11,1200000.0,577,12.1,Newton
 Avon,MA,02322,No Townhouse data available,,,,,,
 Boston,MA,02163,No Townhouse data available,,,,,,
 Brookline,NH,03033,No Townhouse data available,,,,,,
